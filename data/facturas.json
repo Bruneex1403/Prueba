@@ -1,0 +1,126 @@
+[
+    {
+        "items": [
+            {
+                "nombre": "Lomo Saltado",
+                "precio": 35.5
+            },
+            {
+                "nombre": "Cabrito",
+                "precio": 32
+            },
+            {
+                "nombre": "Ceviche",
+                "precio": 40
+            },
+            {
+                "nombre": "Pisco Sour",
+                "precio": 25
+            },
+            {
+                "nombre": "Chilcano",
+                "precio": 22
+            },
+            {
+                "nombre": "Cerveza Pilsen",
+                "precio": 12
+            }
+        ],
+        "fecha": "2025-09-19T00:14:18.958Z",
+        "subtotal": 166.5,
+        "igv": 29.97,
+        "total": 196.47
+    },
+    {
+        "items": [
+            {
+                "nombre": "Arroz con pato",
+                "precio": 25
+            },
+            {
+                "nombre": "Ceviche",
+                "precio": 40
+            },
+            {
+                "nombre": "Milanesa de Pollo",
+                "precio": 15
+            },
+            {
+                "nombre": "Cerveza Pilsen",
+                "precio": 12
+            },
+            {
+                "nombre": "Pisco Sour",
+                "precio": 25
+            },
+            {
+                "nombre": "Chilcano",
+                "precio": 22
+            }
+        ],
+        "fecha": "2025-09-19T00:30:48.463Z",
+        "subtotal": 139,
+        "igv": 25.02,
+        "total": 164.02
+    },
+    {
+        "items": [
+            {
+                "nombre": "Lomo Saltado",
+                "precio": 35.5
+            },
+            {
+                "nombre": "Aji de Gallina",
+                "precio": 30
+            },
+            {
+                "nombre": "Cabrito",
+                "precio": 32
+            },
+            {
+                "nombre": "Pisco Sour",
+                "precio": 25
+            },
+            {
+                "nombre": "Chilcano",
+                "precio": 22
+            }
+        ],
+        "fecha": "2025-09-19T00:36:09.951Z",
+        "subtotal": 144.5,
+        "igv": 26.01,
+        "total": 170.51
+    },
+    {
+        "items": [
+            {
+                "nombre": "Lomo Saltado",
+                "precio": 35.5
+            },
+            {
+                "nombre": "Ceviche",
+                "precio": 40
+            }
+        ],
+        "fecha": "2026-04-29T17:39:19.497Z",
+        "subtotal": 75.5,
+        "igv": 13.59,
+        "total": 89.09
+    },
+    {
+        "items": [
+            {
+                "nombre": "Cabrito",
+                "precio": 32
+            },
+            {
+                "nombre": "Chilcano",
+                "precio": 22
+            }
+        ],
+        "fecha": "2026-04-29T17:47:43.541Z",
+        "subtotal": 54,
+        "igv": 9.72,
+        "total": 63.72
+    }
+]
