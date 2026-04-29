@@ -122,5 +122,21 @@
         "subtotal": 54,
         "igv": 9.72,
         "total": 63.72
+    },
+    {
+        "items": [
+            {
+                "nombre": "Ceviche",
+                "precio": 40
+            },
+            {
+                "nombre": "Rocoto Relleno",
+                "precio": 30
+            }
+        ],
+        "fecha": "2026-04-29T21:19:47.743Z",
+        "subtotal": 70,
+        "igv": 12.6,
+        "total": 82.6
     }
 ]

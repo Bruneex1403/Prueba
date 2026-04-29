@@ -22,5 +22,9 @@
     {
         "nombre": "Milanesa de Pollo",
         "precio": 15
+    },
+    {
+        "nombre": "Rocoto Relleno",
+        "precio": 30
     }
 ]

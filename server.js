@@ -92,12 +92,9 @@ app.use('/api/*', (req, res) => {
 // ===========================================
 
 app.listen(PORT, () => {
-    console.log('=================================================');
-    console.log('  🍽️  Carta de Restaurante - Clean Architecture  ');
-    console.log('=================================================');
+   
     console.log(`  Servidor corriendo en: http://localhost:${PORT}`);
     console.log(`  API Platos:    http://localhost:${PORT}/api/platos`);
     console.log(`  API Tragos:    http://localhost:${PORT}/api/tragos`);
     console.log(`  API Facturas:  http://localhost:${PORT}/api/facturas`);
-    console.log('=================================================');
 });
