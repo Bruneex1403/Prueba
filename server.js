@@ -77,7 +77,7 @@ app.use('/api/platos',   createPlatoRouter(platoController));
 app.use('/api/tragos',   createTragoRouter(tragoController));
 app.use('/api/facturas', createFacturaRouter(facturaController));
 
-// Ruta de salud — útil para verificar que el servidor está en línea
+// Ruta de api/health — útil para verificar que el servidor está en línea
 app.get('/api/health', (req, res) => {
     res.status(200).json({ status: 'OK', message: 'Servidor de Carta de Restaurante activo.' });
 });
